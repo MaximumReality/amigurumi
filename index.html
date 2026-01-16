@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Maximum Reality: Yarn-Bound</title>
+    <style>
+        body { 
+            margin: 0; 
+            background-color: #1a1a1a; /* Cyberpunk dark background */
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            height: 100vh;
+            overflow: hidden;
+        }
+        #gameCanvas {
+            border: 4px solid #ff00ff; /* Neon pink border */
+            box-shadow: 0 0 20px #ff00ff;
+            background: url('picnic_pattern.png'); /* A nod to your Sora video! */
+            max-width: 100%;
+            max-height: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <canvas id="gameCanvas"></canvas>
+
+    <div id="ui-layer" style="position: absolute; top: 10px; left: 10px; color: white; font-family: monospace;">
+        <div>Suit: <span id="currentSuit">Mochkil Classic</span></div>
+        <div>Thread Count: <span id="health">100%</span></div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
